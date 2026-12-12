@@ -2,6 +2,42 @@
 
 All notable changes to The Monero Wallet. Dates are UTC.
 
+## 1.7.3 (2026-12-12)
+
+A clearer link. Wallets, keys and backups are unchanged.
+
+### Wallet (web)
+- The welcome screen's third link is now called "GitHub". It leads to this repository: release notes, the desktop app's source and how to check a build. The wallet's own code is not published
+
+## 1.7.2 (2026-12-12)
+
+Icons on the welcome screen. Wallets, keys and backups are unchanged.
+
+### Wallet (web)
+- "Create a new wallet" and "I already have a wallet" now carry icons, so the two choices are easier to tell apart at a glance
+
+## 1.7.1 (2026-12-12)
+
+A longer auto-lock and an earlier warning. Wallets, keys and backups are unchanged.
+
+### Wallet (web)
+- **Auto-lock now waits 20 minutes without activity** instead of 5. If you had the old 5-minute default, it moves to 20 once; any other time you picked is kept. Settings › Security offers 1, 5, 20 and 30 minutes or an hour
+- **The warning comes a minute before** the wallet locks itself (half the time with the 1-minute setting)
+
+## 1.7.0 (2026-12-12)
+
+Lock and unlock, made easier. Wallets, keys and backups are unchanged.
+
+### Wallet (web)
+- **Unlock with a passkey.** Face ID, Touch ID, a fingerprint, Windows Hello or a security key can open the wallet instead of typing the password. It is switched on in Settings › Security and only works in that browser on that device. The password keeps working, and backups and secrets still ask for it. Changing the password switches passkey unlock off
+- How it works: the passkey's PRF extension gives a secret that only the authenticator can produce after its own check. The vault key is sealed with it and stays on the device. A passkey that can't produce the secret is refused at setup
+- **A warning before the automatic lock.** 30 seconds before the wallet locks itself, a notice offers "Stay unlocked" or "Lock now". Any key, click or scroll also keeps it open
+- **Lock when you leave the app** (off by default): locks as soon as you switch to another tab or app, minimise the window or turn the screen off
+- **Alt + L** (⌥ L on a Mac) locks the wallet from anywhere, and there is a Lock button in the side menu on larger screens
+- Auto-lock can now also be set to 30 minutes
+- The lock screen says why it locked, can show the password while you type it and warns when Caps Lock is on
+- The welcome screen is tighter: the logo, the promise and the buttons sit together, with links to how keys are protected, questions and this GitHub page
+
 ## 1.6.0 (2026-12-11)
 
 Usage counts learn how far a new user gets. Wallets, keys and backups are unchanged.
