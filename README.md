@@ -13,7 +13,7 @@ Your keys are created and encrypted on your device. There is no account, and not
 
 </div>
 
-> **Web wallet 1.6.0, desktop apps 1.1.0.** The wallet is reviewed and tested by its makers before every release, including real payments on Monero's test network. Use it for everyday amounts and keep savings in a hardware or cold wallet.
+> **Web wallet 1.7.3, desktop apps 1.1.0.** The wallet is reviewed and tested by its makers before every release, including real payments on Monero's test network. Use it for everyday amounts and keep savings in a hardware or cold wallet.
 
 ## Get the wallet
 
@@ -42,7 +42,7 @@ Step-by-step instructions for every device, including the first-launch warning o
 - **Coin control.** See the individual coins behind your balance and freeze the ones you do not want spent.
 - **Encrypted backup file.** Move every wallet, label, note and contact to another device in one file.
 - **Safe re-send.** If the connection drops while a payment is going out, the wallet never guesses: it offers to send the same signed payment again, which cannot pay twice.
-- **Locks itself.** Auto-lock, hidden balances, clipboard clearing and a warning for look-alike addresses.
+- **Locks itself.** Auto-lock with a warning first, optional lock when you leave the app, unlock with a passkey (Face ID, fingerprint, Windows Hello), hidden balances, clipboard clearing and a warning for look-alike addresses.
 - **Buy and swap** through a link-out to an exchange service. The wallet never handles the exchange itself.
 
 Not available yet: hardware wallets, multisig, Tor built into the desktop app, 13-word MyMonero phrases, and translations. The [full list](https://themonerowallet.com/features/) is on the website.
